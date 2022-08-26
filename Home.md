@@ -10,6 +10,10 @@ AIを使ったリアルタイムボイスチェンジャー[MMVC](https://github
   - CPU/GPU切り替え
   - リアルタイム/ニアリアルタイム声質変換
 
+# デモ動画
+## リアルタイム性
+https://user-images.githubusercontent.com/48346627/186905156-79eca29d-95e6-4001-9df7-3d75d303f0c4.mp4
+
 # 文書の構成
 本Wikiには次のページ構成となっています。
 - 010_共通

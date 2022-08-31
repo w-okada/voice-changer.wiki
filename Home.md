@@ -33,6 +33,9 @@ https://user-images.githubusercontent.com/48346627/186905156-79eca29d-95e6-4001-
 - [Corpus Voice Recorder](https://github.com/w-okada/voice-recorder)
   - MMVCに特化した学習用音声録音アプリを公開しています。音声データの作成の作成が一番手間のかかる作業ですが、この手間をかなり省くことができると思います。
 
+# 簡易デモ
+- [Colab](https://github.com/w-okada/voice-changer/blob/dev/VoiceChangerDemo.ipynb)を用いてデモ版を動かすことができます。
+　
 # 免責事項
 本ソフトウェアの使用または使用不能により生じたいかなる直接損害・間接損害・波及的損害・結果的損害 または特別損害についても、一切責任を負いません。
 

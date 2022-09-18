@@ -14,6 +14,9 @@ AIを使ったリアルタイムボイスチェンジャー[MMVC](https://github
 ## リアルタイム性
 https://user-images.githubusercontent.com/48346627/186905156-79eca29d-95e6-4001-9df7-3d75d303f0c4.mp4
 
+## Google Colabでの実行
+https://twitter.com/DannadoriYellow/status/1564897136999022592
+
 # 文書の構成
 本Wikiには次のページ構成となっています。
 - 010_共通

@@ -11,7 +11,7 @@ AIを使ったリアルタイムボイスチェンジャー[MMVC](https://github
   - リアルタイム/ニアリアルタイム声質変換
 
 
-ボイスチェンジャは、サーバ・クライアント構成で動いています。MMVCのサーバを別のPC上で動かすことで、ゲーム実況など他の不可の高い処理への影響を抑えながら動かすことができます。（MacのChromeからも利用できます！！）
+このコンテナのボイスチェンジャは、サーバ・クライアント構成で動きます。MMVCのサーバを別のPC上で動かすことで、ゲーム実況など他の不可の高い処理への影響を抑えながら動かすことができます。（MacのChromeからも利用できます！！）
 ![image](https://user-images.githubusercontent.com/48346627/193464403-ca981f72-6186-4eda-b715-55abdf236b17.png)
 
 
@@ -38,10 +38,6 @@ https://twitter.com/DannadoriYellow/status/1564897136999022592
   - トレーニング用のレコーダーアプリについて記載
 - 900_FAQ
   - よくある質問
-
-# 関連
-- [Corpus Voice Recorder](https://github.com/w-okada/voice-recorder)
-  - MMVCに特化した学習用音声録音アプリを公開しています。音声データの作成の作成が一番手間のかかる作業ですが、この手間をかなり省くことができると思います。
 
 # 簡易デモ
 - [Colab](https://github.com/w-okada/voice-changer/blob/dev/VoiceChangerDemo.ipynb)を用いてデモ版を動かすことができます。

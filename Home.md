@@ -17,7 +17,17 @@ AIを使ったリアルタイムボイスチェンジャー[MMVC](https://github
 
 # デモ動画
 ## リアルタイム性
+
+GPUを使用すると100msec強の遅延で変換することが可能です。
+
+https://user-images.githubusercontent.com/48346627/199807082-9d2ca75b-3a05-463d-b32e-14e663603626.mp4
+
+
+
+### CPUとGPUの比較(古いバージョン)
 https://user-images.githubusercontent.com/48346627/186905156-79eca29d-95e6-4001-9df7-3d75d303f0c4.mp4
+
+
 
 ## Google Colabでの実行
 https://twitter.com/DannadoriYellow/status/1564897136999022592
@@ -40,7 +50,10 @@ https://twitter.com/DannadoriYellow/status/1564897136999022592
   - よくある質問
 
 # 簡易デモ
-- [Colab](https://github.com/w-okada/voice-changer/blob/dev/VoiceChangerDemo.ipynb)を用いてデモ版を動かすことができます。
+Colabを用いてデモ版を動かすことができます。
+- [簡単バージョン](https://github.com/w-okada/voice-changer/blob/master/VoiceChangerDemo_Simple.ipynb): 事前設定なしでColabから実行できます。 
+- [詳細バージョン](https://github.com/w-okada/voice-changer/blob/master/VoiceChangerDemo.ipynb): Google Driveと連携してモデルを読み込むことができます。
+
 　
 # 免責事項
 本ソフトウェアの使用または使用不能により生じたいかなる直接損害・間接損害・波及的損害・結果的損害 または特別損害についても、一切責任を負いません。

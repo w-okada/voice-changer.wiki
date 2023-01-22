@@ -5,4 +5,4 @@ VC Helper
 AIを使ったリアルタイムボイスチェンジャー[MMVC](https://github.com/isletennos/MMVC_Trainer)のヘルパーアプリケーションです。
 
 # 使用方法
-詳細は[こちら](https://zenn.dev/wok/articles/s01_vc001_top)に纏まっています。
+[こちら](https://github.com/w-okada/voice-changer)からご確認ください。
